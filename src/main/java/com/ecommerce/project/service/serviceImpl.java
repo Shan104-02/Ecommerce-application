@@ -26,7 +26,7 @@ public class serviceImpl implements categoryService{
         boolean isExists = categories.stream().anyMatch(c -> c.getCategoryName().equals(category.getCategoryName()));
         if(!isExists) {
             categories.add(category);
-            return"category added successfully";
+            return"category added successfully yeee";
         }
         else {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "category already exists");
